@@ -9,7 +9,7 @@ OUT_DIR = "/output"
 CHAR_CAP = 200
 
 CANDIDATES = [
-    "Grilled cheese with mayo on the outside, not butter, four minutes a side till it shatters gold; Nan called it butter for thirty years and then we found the jar.",
+    "Nan's grilled cheese: mayo on the outside, not butter, so the crust shatters gold and the cheddar oozes; she called it butter for 30 years till we found the jar.",
     "Mum's fried rice only tastes like home if the rice is yesterday's, so she still cooks double 'by accident' every Sunday.",
     "Tomato soup gets a spoon of sugar and a cold knob of butter stirred in at the end, the way Dad does it while swearing he never measures.",
     "Garlic fried rice: day-old rice, a whole head of garlic fried gold in lard, and Lola's rule that nobody stirs until it crackles.",
@@ -18,7 +18,9 @@ CANDIDATES = [
     "Scrambled eggs pulled off the heat a minute early with a cold knob of butter, exactly how Dad makes them and exactly why he's late every morning.",
     "Banana bread only works with bananas so black the house thinks we've given up on them.",
 ]
-PICK = 5
+# Pick 0: one trick (mayo, not butter), crust and ooze on the page, and the joke is the
+# family's own reveal. The roast-potato draft (5) read as a three-step list.
+PICK = 0
 
 
 def main() -> None:
