@@ -9,7 +9,7 @@ OUT_DIR = "/output"
 CHAR_CAP = 200
 
 CANDIDATES = [
-    "Nan's grilled cheese: mayo on the outside, not butter, so the crust shatters gold and the cheddar oozes; she called it butter for 30 years till we found the jar.",
+    "Nan's grilled cheese: mayo on the outside, not butter, so the crust crackles gold and the cheddar oozes; she called it butter for 30 years till we found the jar.",
     "Mum's fried rice only tastes like home if the rice is yesterday's, so she still cooks double 'by accident' every Sunday.",
     "Tomato soup gets a spoon of sugar and a cold knob of butter stirred in at the end, the way Dad does it while swearing he never measures.",
     "Garlic fried rice: day-old rice, a whole head of garlic fried gold in lard, and Lola's rule that nobody stirs until it crackles.",
